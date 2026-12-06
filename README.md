@@ -6,9 +6,12 @@ Aplikasi kasir lokal berbahasa Indonesia untuk praktikum **Automation System**. 
 
 ## Identitas praktikum
 
-| Nama anggota | NIM | Pembagian tugas aktual |
-| --- | --- | --- |
-| [Isi nama] | [Isi NIM] | [Isi kontribusi] |
+| Nama anggota | NIM |
+| --- | --- |
+| Ahmad Zulfa Aulia Rahman | 312310029 |
+| Muhammad Hafidz Faujan | 312310136 |
+| Ilham Maulana | 312310514 |
+
 
 ## Tiga fitur yang ditambahkan
 
