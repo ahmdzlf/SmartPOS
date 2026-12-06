@@ -1,0 +1,14 @@
+1. LULUS | Inisialisasi | Database baru berisi 5 kategori dan 15 produk.
+2. LULUS | Seed berulang | Jumlah tetap 5 kategori dan 15 produk.
+3. LULUS | CRUD produk | Beras uji ditampilkan, diubah menjadi Beras premium, lalu dihapus.
+4. LULUS | Kode unik | Kode UJI kedua ditolak.
+5. LULUS | Pencarian dan filter | Kategori Minuman, Rp5.000–12.000 dan kata PRD menghasilkan Air Mineral dan Americano.
+6. LULUS | Transaksi multiproduk | 2 Kopi Susu dan 1 Americano. Total Rp42.000, kembali Rp8.000.
+7. LULUS | Pengurangan stok | Kopi Susu 30 menjadi 28, Americano 25 menjadi 24.
+8. LULUS | Stok kurang | Permintaan 29 unit ditolak pada stok 28.
+9. LULUS | Pembayaran kurang | Rp14.999 ditolak untuk tagihan Rp15.000.
+10. LULUS | Rollback | Gagal pada item kedua. Stok, header dan detail identik dengan keadaan awal transaksi.
+11. LULUS | Riwayat harga dan nama | Katalog berubah menjadi Rp16.000. Detail tetap Kopi Susu seharga Rp15.000.
+12. LULUS | Ekspor Excel | Tiga worksheet terbaca. Rekap 3 unit dan Rp42.000.
+13. LULUS | Cadangan dan unduhan | Unduhan identik dengan salinan SQLite. Integritas ok, transaksi Rp42.000 tersedia.
+14. LULUS | Navigasi dan dasbor | Sembilan halaman HTTP 200. Peringkat pertama 2 unit, kedua 1 unit.
